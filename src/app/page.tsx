@@ -475,14 +475,14 @@ export default function PortfolioPage() {
               } else if (y <= 0.5) {
                 // Top Half
                 if (x < 0.35) {
-                  // Top-Left (Assuming Resume)
+                  // Top-Left (Resume)
                   document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
                 } else if (x >= 0.35 && x < 0.65) {
-                  // Top-Middle (Assuming Services)
-                  document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
-                } else {
-                  // Top-Right (Assuming UI/UX)
+                  // Top-Middle (UI/UX - Disabled)
                   // Do nothing
+                } else {
+                  // Top-Right (Services -> What I Do)
+                  document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
                 }
               }
             }}
